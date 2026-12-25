@@ -3852,6 +3852,18 @@ main,
 .project-row:hover .algo-track > span:nth-of-type(even) {
   transform: translateY(9px);
 }
+.visual-neurotap {
+  background: #160d26;
+}
+.visual-neurotap img {
+  display: block;
+  width: min(100%, 600px);
+  height: 100%;
+  margin-inline: auto;
+  object-fit: cover;
+  object-position: center 17%;
+  mask-image: linear-gradient(to right, transparent, #000 18% 82%, transparent);
+}
 .motto-section {
   width: 100%;
   padding: 64px max(72px, calc((100vw - 1320px) / 2)) 112px;
